@@ -12,7 +12,7 @@ from flask import Flask, jsonify, redirect, request, session
 #   SCRIPT_TOKEN : Matching token stored in Apps Script -> Script Properties
 #   SECRET_KEY   : Long random string for Flask session cookies
 #   APP_PASSWORD : Login password (optional; leave blank to disable login)
-SCRIPT_URL = os.environ.get("SCRIPT_URL", "").strip()
+SCRIPT_URL = os.environ.get("https://script.google.com/macros/s/AKfycbwlg_mCIdW-pDSwbCYd5Rl0NZirsmtKq01JAGMQPJSvu9ZxmpeMWYhcsXGiLbuNNQIi/exec", "").strip()
 SCRIPT_TOKEN = os.environ.get("SCRIPT_TOKEN", "").strip()
 MONTH_RE = re.compile(r"^(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)-\d{4}$")
 
